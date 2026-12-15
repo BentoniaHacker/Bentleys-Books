@@ -1,6 +1,6 @@
 {
  "format": 2,
- "updatedAt": 1797370169,
+ "updatedAt": 1797370173,
  "books": [
   {
    "id": "the-bench-4d5011",
@@ -16,12 +16,12 @@
  ],
  "sections": [
   {
-   "id": "sjwyqz7",
-   "name": "The Year 2000 Truth"
-  },
-  {
    "id": "y2026",
    "name": "2026"
+  },
+  {
+   "id": "sjwyqz7",
+   "name": "The Year 2000 Truth"
   }
  ]
 }

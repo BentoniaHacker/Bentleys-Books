@@ -1,0 +1,405 @@
+{
+ "index": 9,
+ "title": "Chapter 6",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Chapter 6",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "12/31/1999",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "9:32 PM",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "If he was going to save the world (in order to save his family) during Y2K, Miles had better hurry up. Instead of going to his neighbor's New Year's party, Miles had decided to stay home at his apartment and think. He needed to know what would save the computers in his apartment from getting confused by the date 2000.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Except that was it! Make it think that it is not 2000! After only a few minutes of planning, Miles had decided what he was going to do: reset every computer he could find to the point where it would think that it was still 1999 when, in reality, it was 2000!",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles raced to his new iMac G3. He booted it up, logged in, and went to the settings in surprising time (considering what year it was). He ended up resetting the date to December 31, 1998 at the same time as the current moment (exactly one year ago).",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "This will help a lot, thought Miles as he closed up his computer. He wouldn't just need to do it for that, though. In order to be able to use his computer to do what he wanted, he would need to reset other items, like things that would help his computer connect to other computers.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "In 1999, this would be the modem. Miles rushed to his apartment’s modem internet line, and plugged the floppy disk in. He then reset the date to December 31, 1998. He could now dial up to his computer and connect it to the internet so he could save other computers.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Might as well have a backup, too, thought Miles, who was very pleased with himself. He promptly reset his parents' computer, his old Windows computer, and anything else he could find around his apartment, just in case.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles looked at the clock: 11:56 PM. Four minutes until Y2K. Then it was three. Miles got his party hat and horn ready. Two minutes left. He went to the window. Just a moment after the clock struck 12:00 and he was blowing his party horn, the streetlights outside his window went out one by one. ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After a second, Miles heard sirens wail in the distance, each of them coming closer or going further away. The city beyond was nowhere to be seen. Washington, D.C., the capital, of all places, was gone with the light.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After three seconds past midnight (just enough time for Miles’ fear to set in), his entire apartment building went pitch black. He couldn’t see anything to the point where he tripped on the floor of the kitchen.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After some struggling to get up, Miles grabbed his family's emergency stash and flipped on a flashlight. After finding his way to the radio, Miles flipped it on. There was no need to change the channel; Y2K was everywhere.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "The radio squawked, “...effects of Y2K. Scholars and experts have been saying already that this is the most disastrous global event since World War II. Most electricity grids have been shut down, leaving our world black tonight. Reports have just come in that President Clinton has thankfully been able to land safely in a field near Casper, Wyoming before preparing for a long road trip across the country to attend to urgent matters in Washington, D.C. Other airplanes, besides Air Force One, have not been so lucky. Multiple planes, having lost radar and radio contact with the ground, have crashed just feet away from blackened airstrips. Other news would include the surprising number of traffic lights malfunctioning, resulting in traffic control confusion; along with the surprising number of hospital deaths due to major equipment failure; crime rates rising unexpectedly due to police communications and streetlight failures, and more, including...”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles walked to the other room, but kept the radio on for fear of losing that, too. Even he had been having doubts about whether Y2K was real, and it still felt like he was in a dream (no, a nightmare) rather than real life. He even pinched himself, and yes, it was real.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles' family was coming into his apartment, panicked, but Miles was too focused to notice. He ran like he had never run before to his iMac G3, logged in, and looked at the time in the corner: 12:07 AM. And on January 1, 1999, too. It seemed like it had worked, but next came the real test.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles, after a few minutes, had successfully connected to the phone and was online. He opened the browser, typed in \"google.com,\" and searched up \"Y2K\". It had worked. Miles had elaborately saved his computer. Just then, he heard his mother's scared voice, calling his name.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "As he embraced his family, flashlight in hand, Miles thought about the millions who were out there, waiting for somebody to step up, waiting for something good to happen. Nobody could save anything, because nothing worked. Except for Miles. Whether he wanted to or not, it was now up to Miles to save the world.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  }
+ ]
+}

@@ -1,7 +1,18 @@
 {
  "format": 2,
- "updatedAt": 1797376314.9201558,
+ "updatedAt": 1797376405.0839539,
  "books": [
+  {
+   "id": "the-y2k-truth-phase-1-808970",
+   "title": "The Y2K Truth | Phase 1",
+   "author": "Bentley Gleason",
+   "year": 2026,
+   "cover": "cover.png",
+   "chapterCount": 10,
+   "wordCount": 4967,
+   "addedOn": 1797376405,
+   "section": "sjwyqz7"
+  },
   {
    "id": "the-bench-4d5011",
    "title": "The Bench",

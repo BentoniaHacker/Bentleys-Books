@@ -1,0 +1,23 @@
+{
+ "id": "phase-1-happy-new-millennium-c23440",
+ "title": "Phase 1 | Happy New Millennium",
+ "author": "Bentley Gleason",
+ "language": "en",
+ "description": "",
+ "year": 2026,
+ "cover": "cover.png",
+ "wordCount": 4967,
+ "chapters": [
+  {
+   "title": "Cover",
+   "file": "ch001.json",
+   "words": 0
+  },
+  {
+   "title": "Chapter 1",
+   "file": "ch002.json",
+   "words": 4967
+  }
+ ],
+ "fonts": []
+}

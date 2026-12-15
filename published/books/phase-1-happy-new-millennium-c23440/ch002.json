@@ -1,0 +1,2917 @@
+{
+ "index": 1,
+ "title": "Chapter 1",
+ "blocks": [
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Y2K",
+     "",
+     {
+      "size": 2.273,
+      "family": "\"Menlo\""
+     }
+    ],
+    [
+     ", also known as the Millennium Bug, was the widespread computer bug and global scare that threatened to disrupt major systems as the year 2000 approached. Because early programmers used a two-digit shortcut to save expensive memory space, many computers were expected to misinterpret the year 2000 as 1900, which could have caused widespread software failures across critical infrastructure like banking, power grids, and air traffic control. While",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "img",
+   "src": "images/OPS_images_image.png",
+   "alt": "USB USB",
+   "style": {
+    "mt": 0.872,
+    "mb": 0.872,
+    "align": "left",
+    "w": 8.805,
+    "ml": 10.577,
+    "mr": 0.0
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " the media-fed fear of a societal collapse led some people to stockpile supplies, the new year passed with very few actual incidents.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Prologue",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "April 1995",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Bruce Anderson",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tCampaign posters were everywhere. Secret Service agents wherever you look. People making speeches, crowds chanting, anything you can think of. This was a major campaign rally destination in Baltimore, Maryland, for the 1996 Presidential election. It was all just part of the excitement of 1995, I guess.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThough it wouldn’t be like that for long. If it weren’t for me, Bruce Anderson, I mean. Everything was perfectly fine, all because I was here. Oh, I almost forgot- I need to tell you something.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tI, the newbie, was running for President of the United States, and I wasn’t just in Baltimore to watch. Oh, no- instead, I am, at this very moment, speaking at that rally. Maybe you should listen- this is why you should vote, after all. For me.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t“...Our world today is ruled by communists and tyrants. And, as much as we would like to hide it away, the United States isn’t perfect, either. Other candidates are blind to this, and the United States will soon become like these tyrants, too. That is why you should vote for me, Bruce Anderson. I will make sure everybody has a voice in this world, and will continue to for the next four years.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tI jump off of the stage and into the crowd. They are going to forever remember the person who will save them from the troubles to come. And just as I will catch them from the problems of the future, they will catch me.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tAll of a sudden, I feel a loud thud, and then a sharp pain in my head and my spine. Did they not catch me, the traveler from afar who came all this way to save them from their strife?",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThat’s when, in all of my soreness and pain, I realize I never heard anybody chant or agree to what I was saying when I was on the stage. I also realized that, in my excitement, there was only one or two people standing below the stage.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tI look up. There are two people standing over me, arguing over whether to take me to the hospital or not. I try to speak, but nothing comes out. Is that a star? I thought it was the middle of the day…",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "img",
+   "src": "images/OPS_images_image-1.png",
+   "alt": "Rectangle Rectangle",
+   "style": {
+    "mt": 0.0,
+    "mb": 0.0,
+    "align": "left",
+    "w": 34.036,
+    "ml": 0.0,
+    "mr": 0.0
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tAfter being in the hospital for several days, along with several news interviews from my hospital bed, I have decided that the people of the future, and the present, don’t deserve to be saved. They deserve the troubles to come. And I might just add a few of them to their cup as well. Y2K was never going to happen (believe me, I know), but, with a little bit of excessive technology, I could launch my greatest computer project yet. It wouldn’t be payback, or another desperate cry to save this world. Oh, no. It would be revenge on the people I tried to save.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Phase",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 3.636,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.15,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "One",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 10.455,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.165,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "img",
+   "src": "images/OPS_images_image-1.png",
+   "alt": "Rectangle Rectangle",
+   "style": {
+    "mt": 0.0,
+    "mb": 0.0,
+    "align": "center",
+    "w": 34.04,
+    "ml": 0.0,
+    "mr": 0.0
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.818,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.4,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Happy New Millennium",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 4.545,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Chapter 1",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "12/8/1999",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "2:45 PM",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles was an ordinary kid, at least in most ways. He went to school, went home, did ordinary kid things like chores and sports, and then it started all over again. There were multiple things, though, that set Miles apart.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Probably one of the best things about Miles was that he was always prepared for everything. Whether it was a disaster or a school event, you could always count on the fact that Miles was ready to the best of his ability. However, not everything else about Miles was as great.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "For one, his absurd, wild, and horrible obsession with technology led him to do things that weren't exactly the best use of his school computer. He didn't want to do these things, of course, but sometimes his impulses got the best of him, threw it out, and left the worst of him there to wreck havoc. It had gotten to the point where he was bothering; even, distracting more at school.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Which goes on to the next thing that was not so great about Miles, which is the fact that he doesn't have any friends. He likes to consider some people his friends, even though they pick on him a lot of the time. Why? Because of two things: his lack of friends, and his computer problems.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Those weren't the only reasons Miles was in a tough space right now. He was also having some doubts about whether he should be into computers at all. Most of the time it was fun, but a lot of times his so-called gifts felt like a curse. When he was doing it at home it felt natural and fun, but at school he wished he had never laid eyes on a computer.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "It was the last period of the day, and Miles was thinking about all of these things while he was supposed to be doing his math assignment. Usually, he didn't do much of his math, and this was true especially today, because it was the last day of school before Winter Break. Instead, he was making his computer let out a loud beep on demand.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "This was one of those times where he didn't think he had anything better to do, and so his impulses got the best of him. He then made bad choices without thinking, like making his computer beep. Sometimes, he also thought that this kind of thing would make people laugh- and in his mind, that meant more friends.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles typed a few commands on his computer and it beeped loudly. The beep was almost like a loud, high pitched squeal. It wasn’t low, in fact, it was made at such a high frequency that nobody noticed it at first. Miles himself could barely hear it.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Slowly but surely, people started to notice. Some plugged their ears, while others looked at Miles in disbelief. Was it possible that a computer inside of a public school computer lab could even beep that high-pitched tone?",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "The very last person to notice was the teacher, who looked ancient enough to not be able to hear it at all, and who then walked over to Miles’ desk. Miles then struggled to open some windows and make it stop. Looking very displeased, the teacher then checked his math tab (which said 0%) and promptly gave him a math paper in exchange for his computer. Miles was then sent to the main office for the rest of the day.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "On the car ride home, which was not much better than school, Miles sat and listened to the same speech his mom had given him over and over again. It was something about \"computers,\" \"privileges,\" and \"rights.\"",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "What he was really thinking about, though, was Y2K. In 1999, the whole world was watching what would happen to vital computer systems when the clock struck midnight on January 1, 2000. He and his dumb computer skills were trying to be ready, but failing miserably. It was said that vital computer systems would fail then, because they would not recognize the date \"00\". And Miles, try as he might, could do nothing to change that.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Chapter 2",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "12/9/1999",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "11:27 AM",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles, being the prepared person he is, was currently using his first day of Winter Break to plan for Y2K. He still had vain hopes of trying to save at least himself from Y2K, if not his family. He knew that he couldn't save everybody, but he would at least try to keep his family safe.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "He was supposed to be doing the dishes, due to his computer blunder yesterday, but instead he was, well, standing in the kitchen ",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     "acting ",
+     "i",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     "like he was doing the dishes. What he was really doing was thinking. He needed to know how he could save his family, or at least protect them, from the imminent danger of Y2K.",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.0,
+    "family": "\"Arial\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Right now, he was brainstorming exactly how he would do that. To make it simpler for himself, he was first listing all of the computer systems that Y2K would impact that were absolutely vital for the world to survive. His list went from water, electricity, and other necessary power grids to other needs like traffic lights, airplane radios, police computers, and so much more.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Even more examples might include hospital systems, streetlights, security systems, locks, alarms, government systems, phone lines, emergency communication systems, television, and many others.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles put a dirty dish from the sink into the dishwasher, only to realize that the dishwasher was clean. Upon closer inspection, he realized that nearly half of the clean dishwasher was filled with dirty dishes from the sink. He decided that, in order to cover up his mistake, he should just run the half-clean dishwasher again so that all of them would be clean.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Now, Miles was narrowing it down to only systems that would impact his family and himself. He soon realized that nearly every computer on his previous list would impact his family in some way. Even the loss of police computers would impact the crime rates around his area, which would increase the chances of bad things happening to Miles and his family.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Anything that knew the date would be shut down and not work. Even worse, things might start doing their jobs wrong. If the traffic lights were all green or all red, that would be disastrous and many car accidents would happen, affecting Miles and his family.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles went outside, having ‘done’ the dishes, and looked around at the world as he walked down the street. The world was in danger, and all he cared about was his family and himself. Selfish, but really those were the only people who had ever thought anything good about him.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "If all vital systems, or at least most of them, failed, then there would be no systems to fix them. If everything didn't work, there would be nothing that did work to fix it. Then, everything that failed would be broken forever, unless somebody found a system that could fix them. The world would be in imminent danger.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "So would Miles' family. The whole world's failing systems would eventually impact Miles and his family, and they would be in danger, too. There was no way to just save his family without saving everybody. These were corporations' and governments' servers he was talking about, not just any computers. If Miles wanted to save himself and his family, he would have to save the world.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Chapter 3",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "12/9/1999",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "11:27 AM",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles was hard at work. He had figured something out! But only for once. His plan? Code a floppy disk to, when plugged into a computer, save the world. How it would save the world was actually very simple: it would trick the computer into thinking that it was that day in ",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     "1998",
+     "i",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     ", or one year ago. That way, he would have at least a year before the computers he ‘tricked’ would shut down, because they wouldn’t actually know the date.",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.0,
+    "family": "\"Arial\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "But first, for those of you that haven’t quite caught on to the latest inventions in technology yet, let me explain what a floppy disk is. A floppy disk, which was the standard for Miles and basically everybody else, was sort of like a large disk drive with a hole that you insert into a computer. It sends information to the computer and can be used to transfer information between computers.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles booted up his own, personal 1998 computer that ran Windows 98. He was hoping to get Apple Computer’s brand-new iMac G3 for Christmas (which was a huge ask), but for now all he had was this slower computer.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After the 20-minute boot process, he heard the computer make a little tone, and he was able to start working. He typed in a piece of code telling the computer where to look for the current date, and then he put in the date he wanted to change it to: the current day, one year ago.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles waited as the computer (which was now very, very warm) used its circuits and wires to upload the code to the floppy disk drive. After about 30 minutes (computers were very slow in 1999-even the iMac G3 was) of the fan on the computer beating furiously from the effort, he was able to safely eject the floppy disk from the computer and pull it out.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "His work was done, but by now the day was almost over. He was really looking forward to getting the iMac G3 for Christmas. Released in 1999, it had the fastest speeds on the market for personal computers, as well as many wonderful case colors. The iMac’s trademark color was Bondi Blue, which he wanted, because it was authentic.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "It would really help him save the world. With those speeds, he could beat Y2K even faster. Though that would be assuming if his floppy disk plan worked. If it didn’t, then, well, he didn’t know what else to do. Eventually, it would be like the world had to start over, and computers wouldn’t even exist.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Chapter 4",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "12/25/1999",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "8:17 AM",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "It was Christmas. Even with the imminent danger the world was facing, it still seemed okay to celebrate. Ornaments on Christmas trees with popcorn strung all around them dotted the neighborhoods (and the living rooms), joyful Christmas music surrounded you everywhere you look, and Y2K seemed like it was going to happen in an eternity.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "And now, it was Christmas morning, the day that you wait for all the way through December and then wish is going to come again after waiting another month. Discarded stockings and gift wrap dotted the floor, new toys and gifts were everywhere, and laughter filled every home.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles opened the second present taken out from under the tree thus far. It was… only a pair of mittens and a beanie. After all, the East Coast, including Washington D.C., was taking a slight shift in weather towards the direction of, well, winter.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "He still hadn’t opened what he was doubtfully going to get: the iMac G3. He didn’t think his parents had saved up enough this year. Also, he wasn’t sure if they even thought that it would be good for him to have it.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“Okay, Miles, before you open your next present, we would like to tell you something,” said Miles’ mom.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“Because you have, well, at least been ",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     "trying ",
+     "i",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     "to behave in school this year,” remarked Miles’ dad mischievously, “And because we felt like it was time for you to get a new one, you can open this present.”",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.0,
+    "family": "\"Arial\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles’ mom pointed to one of the medium to large sized presents near the back. It looked huge, and it felt like it was going to be a big gift.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles’ heart, at this point, was racing as he ran to open it. Wrapping paper flying everywhere, he ripped it open until pulling out a plain cardboard box that had a sticker with a return address that said, “Apple Computer, Inc.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "That was all it took for Miles to pull it out. The color was Bondi Blue, which was very colorful for a computer at the time- that year, they were all a sort of warm white plastic. It was so bright.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After saying thank you to his parents, he started looking into the technical details of it all. If he wanted to stop Y2K, then it would have to work well. Everything seemed so slim, so sleek, and everything was in its place. There were even these new parts of it that were called USB ports!",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Which made Miles remember exactly what he was going to do about Y2K- the floppy disk that he made. He thought that, if it has these new kinds of ports, then would it still have older ways to connect to it?",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Which brings us to what Miles realized then: the iMac G3 doesn’t have a floppy disk drive to plug the floppy disk into! Without a way to connect his floppy disk to the computer to tell it that it was a year earlier, the iMac G3 was useless during Y2K. If he wasn’t able to tell his computer the fake date, he wouldn’t be able to save his computer, and the iMac G3 would be just as useful as any other computer that was shut down from Y2K.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Chapter 5",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "12/27/1999",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "4:45 PM",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles’ solution for the iMac G3’s missing floppy disk drive was probably not going to work. Remember the new USB ports? That was what had replaced the ports for the floppy disk. Some people had run into the same problem as Miles, and their solution was something called a USB floppy drive. You put a floppy disk into it, and then plug the entire thing into the computer’s USB port.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "The thing was, the iMac G3 (which was one of the first computers to switch to USB ports) had just come out only this year. The world didn’t really have very much of a need for USB floppy drives yet, and so they were really scarce for the average Joe to go and buy one.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles, however, was at least going to try. He set off out of his apartment building in downtown Washington, D.C., accompanied by his dad, who knew what he was trying to do, doubted that he could ever make any mark on something that probably wasn’t going to happen like Y2K, and yet he still thought that he might as well help Miles at least try.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "The first place he visited was the strip mall. Visiting specifically the Best Buy store there, he went inside and searched for about an hour inside both floors and throughout every shelf. Multiple times, he found something entirely unrelated but something that he still wanted, and begged his dad to get it for him, only to be turned down constantly. But he never found what he was looking for.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After failing to get the various items that he wanted at Best Buy and failing to find the USB floppy drive, Miles went across the street to Bart’s Electronics Necessities. He perused the shelves just a little bit before deciding that it would just be best to ask the manager, Bart.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“Excuse me, can I speak to Bart?” Miles asked the person at the checkout counter.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“You already are. How can I help you, son?” said the shopkeeper, who looked surprisingly young to have a name like ‘Bart’.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“Do you have a USB floppy drive? Like the thing that you plug a floppy disk into and then plug into the USB port on a computer?”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“I’m sorry, sonny, but that doesn’t sound like anything we have. I wouldn’t know the difference between a floppy whatchamacallit and a U-S-Bee myself, anyway. I mean, they are both floppy, right?” said Bart after looking it up on his store computer.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "The next place Miles went with his dad was the iFix-uBreak phone repair shop inside the mall. It was, after all, just a repair shop for mobile phones, but it seemed big enough to have other electronics and, if the people there knew how to fix electronics, then hopefully they would know a little bit about them, too.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "This time, he didn’t do any browsing through the shelves. Instead, he went straight to the counter and asked about the rare USB floppy drive.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“You mean that you plug the drive into the floppy thing and then it somehow does what you want? Because all we sell here is phone accessories.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "At the next few places Miles went, the people weren’t helpful or knowledgeable at all, either. After going straight to the checkout desk, he was told things like “I’m still not sure what you meant by USB…” and “We can definitely assist you with finding one of our various floppy disks…”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "By that time, it was time to leave and go home. Miles, defeated, had only four days to find the USB floppy drive and reset all of the computers, and, without the drive, he couldn’t reset what was possibly the most important computer for him to reset: his iMac.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "As he was about to enter his apartment, he noticed a box on the doormat of his neighbor’s  doormat. On the sides and the top, the box said, “Bondi Blue VST Drive”. “Bondi Blue” sounded familiar, it being the color of Miles’ new iMac, but Miles, being a computer nerd like he was, was still curious what it was. He had never seen anything with the name “VST Drive” before.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles was defeated, nonetheless. He had tried everything, but he was still going to save the world from Y2K- just not with his new iMac. He would have to use his older, slower Windows 98 computer that he had made the floppy disk on.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Just for fun, though, he decided to use the iMac for something he could use the iMac for: looking up what an “VST Drive” was. He opened his computer up, and after some beeping and whistling from connecting to the modem (which was how you got online, obviously), waiting, and more, he was able to open his browser. Typing in the web address for Google, he searched “VST Drive”.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "What he learned was that the box sitting on his next door neighbor’s doormat was, in fact,  a USB floppy drive sold by a company named VST Technologies. VST even made the floppy drive in the same colors as Apple sold the iMac: and the one next door was the same color as his iMac, Bondi Blue.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles had never stole anything before, and he wasn’t planning to. Instead, maybe he could negotiate with the neighbor next door. Maybe it was an old person and they had no idea what they had just ordered, how rare it was, or even what it could do (you never knew!). Maybe it was somebody who only needed to use it once.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles, after considering his options, told his dad where he was going and went to the front door next to his. He knocked on the door and looked up. The door opened to… an empty apartment. That was until Miles looked down at the kid, who was just a little bit shorter than him, picking up the package at Miles’ feet. After setting it inside his apartment, the kid asked Miles what he could do for him.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“Actually, I was wondering if I could borrow that USB floppy drive for a little bit. I’m your next door neighbor, Miles, and I am, well… trying to save the world from Y2K. The thing is, I just got an iMac G3 and I need to be able to run a floppy disk on it to make it so that it can work during the year 2000. I would just need it for a little bit.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "“You got an iMac G3? I wanted that for Christmas but nobody in my technology-oblivious family would even dream of getting something that expensive for me! I’m James, by the way, and I’m 11. I’ve heard about you at school- are you the person who wiped the library computer, changed all of the book titles to ‘Book #’ plus the book’s actual number, and then got sent home for the rest of the day? You’re a ",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     "legend",
+     "i",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     ". Such a pleasure to meet you.”",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.0,
+    "family": "\"Arial\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles was immediately on-guard about this kid who sounded five years younger than him (even though he was only two years younger). Though, come to think of it, Miles also knew that this kid might be somebody who would actually stand a chance at lending Miles his floppy drive.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "James cut off Miles’ thoughts. “What I was going to do with the floppy drive, actually, was sell it to the highest bidder on eBay. I heard they’re worth lots, so I bought the first one I could find online. It also is pretty much the nicest one I could’ve found- it even is the same color as most of the iMacs!”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles was about to ask James how much he wanted for the USB floppy drive when James  handed him the box and said he could own it for free- if Miles would let James help him with the Y2K thing, whatever that is.",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.0,
+    "family": "\"Arial\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Chapter 6",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "12/31/1999",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "9:32 PM",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "If he was going to save the world (in order to save his family) during Y2K, Miles had better hurry up. Instead of going to his neighbor's New Year's party, Miles had decided to stay home at his apartment and think. He needed to know what would save the computers in his apartment from getting confused by the date 2000.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Except that was it! Make it think that it is not 2000! After only a few minutes of planning, Miles had decided what he was going to do: reset every computer he could find to the point where it would think that it was still 1999 when, in reality, it was 2000!",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles raced to his new iMac G3. He booted it up, logged in, and went to the settings in surprising time (considering what year it was). He ended up resetting the date to December 31, 1998 at the same time as the current moment (exactly one year ago).",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "This will help a lot, thought Miles as he closed up his computer. He wouldn't just need to do it for that, though. In order to be able to use his computer to do what he wanted, he would need to reset other items, like things that would help his computer connect to other computers.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "In 1999, this would be the modem. Miles rushed to his apartment’s modem internet line, and plugged the floppy disk in. He then reset the date to December 31, 1998. He could now dial up to his computer and connect it to the internet so he could save other computers.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Might as well have a backup, too, thought Miles, who was very pleased with himself. He promptly reset his parents' computer, his old Windows computer, and anything else he could find around his apartment, just in case.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles looked at the clock: 11:56 PM. Four minutes until Y2K. Then it was three. Miles got his party hat and horn ready. Two minutes left. He went to the window. Just a moment after the clock struck 12:00 and he was blowing his party horn, the streetlights outside his window went out one by one. ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After a second, Miles heard sirens wail in the distance, each of them coming closer or going further away. The city beyond was nowhere to be seen. Washington, D.C., the capital, of all places, was gone with the light.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After three seconds past midnight (just enough time for Miles’ fear to set in), his entire apartment building went pitch black. He couldn’t see anything to the point where he tripped on the floor of the kitchen.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "After some struggling to get up, Miles grabbed his family's emergency stash and flipped on a flashlight. After finding his way to the radio, Miles flipped it on. There was no need to change the channel; Y2K was everywhere.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "The radio squawked, “...effects of Y2K. Scholars and experts have been saying already that this is the most disastrous global event since World War II. Most electricity grids have been shut down, leaving our world black tonight. Reports have just come in that President Clinton has thankfully been able to land safely in a field near Casper, Wyoming before preparing for a long road trip across the country to attend to urgent matters in Washington, D.C. Other airplanes, besides Air Force One, have not been so lucky. Multiple planes, having lost radar and radio contact with the ground, have crashed just feet away from blackened airstrips. Other news would include the surprising number of traffic lights malfunctioning, resulting in traffic control confusion; along with the surprising number of hospital deaths due to major equipment failure; crime rates rising unexpectedly due to police communications and streetlight failures, and more, including...”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles walked to the other room, but kept the radio on for fear of losing that, too. Even he had been having doubts about whether Y2K was real, and it still felt like he was in a dream (no, a nightmare) rather than real life. He even pinched himself, and yes, it was real.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles' family was coming into his apartment, panicked, but Miles was too focused to notice. He ran like he had never run before to his iMac G3, logged in, and looked at the time in the corner: 12:07 AM. And on January 1, 1999, too. It seemed like it had worked, but next came the real test.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles, after a few minutes, had successfully connected to the phone and was online. He opened the browser, typed in \"google.com,\" and searched up \"Y2K\". It had worked. Miles had elaborately saved his computer. Just then, he heard his mother's scared voice, calling his name.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "As he embraced his family, flashlight in hand, Miles thought about the millions who were out there, waiting for somebody to step up, waiting for something good to happen. Nobody could save anything, because nothing worked. Except for Miles. Whether he wanted to or not, it was now up to Miles to save the world.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "format": 2,
- "updatedAt": 1797308026.4348826,
+ "updatedAt": 1797370117,
  "books": [
   {
    "id": "the-bench-4d5011",
@@ -10,7 +10,14 @@
    "cover": "cover.png",
    "chapterCount": 26,
    "wordCount": 6685,
-   "addedOn": 1797307980
+   "addedOn": 1797307980,
+   "section": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "y2026",
+   "name": "2026"
   }
  ]
 }

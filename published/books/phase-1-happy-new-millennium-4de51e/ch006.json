@@ -1,0 +1,342 @@
+{
+ "index": 5,
+ "title": "Chapter 2",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Chapter 2",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "12/9/1999",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "11:27 AM",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles, being the prepared person he is, was currently using his first day of Winter Break to plan for Y2K. He still had vain hopes of trying to save at least himself from Y2K, if not his family. He knew that he couldn't save everybody, but he would at least try to keep his family safe.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "He was supposed to be doing the dishes, due to his computer blunder yesterday, but instead he was, well, standing in the kitchen ",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     "acting ",
+     "i",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ],
+    [
+     "like he was doing the dishes. What he was really doing was thinking. He needed to know how he could save his family, or at least protect them, from the imminent danger of Y2K.",
+     "",
+     {
+      "size": 1.091,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.0,
+    "family": "\"Arial\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Right now, he was brainstorming exactly how he would do that. To make it simpler for himself, he was first listing all of the computer systems that Y2K would impact that were absolutely vital for the world to survive. His list went from water, electricity, and other necessary power grids to other needs like traffic lights, airplane radios, police computers, and so much more.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Even more examples might include hospital systems, streetlights, security systems, locks, alarms, government systems, phone lines, emergency communication systems, television, and many others.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles put a dirty dish from the sink into the dishwasher, only to realize that the dishwasher was clean. Upon closer inspection, he realized that nearly half of the clean dishwasher was filled with dirty dishes from the sink. He decided that, in order to cover up his mistake, he should just run the half-clean dishwasher again so that all of them would be clean.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Now, Miles was narrowing it down to only systems that would impact his family and himself. He soon realized that nearly every computer on his previous list would impact his family in some way. Even the loss of police computers would impact the crime rates around his area, which would increase the chances of bad things happening to Miles and his family.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Anything that knew the date would be shut down and not work. Even worse, things might start doing their jobs wrong. If the traffic lights were all green or all red, that would be disastrous and many car accidents would happen, affecting Miles and his family.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Miles went outside, having ‘done’ the dishes, and looked around at the world as he walked down the street. The world was in danger, and all he cared about was his family and himself. Selfish, but really those were the only people who had ever thought anything good about him.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "If all vital systems, or at least most of them, failed, then there would be no systems to fix them. If everything didn't work, there would be nothing that did work to fix it. Then, everything that failed would be broken forever, unless somebody found a system that could fix them. The world would be in imminent danger.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "So would Miles' family. The whole world's failing systems would eventually impact Miles and his family, and they would be in danger, too. There was no way to just save his family without saving everybody. These were corporations' and governments' servers he was talking about, not just any computers. If Miles wanted to save himself and his family, he would have to save the world.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 2.615,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.149,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  }
+ ]
+}

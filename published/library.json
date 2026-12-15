@@ -1,7 +1,18 @@
 {
  "format": 2,
- "updatedAt": 1797373722.7889485,
+ "updatedAt": 1797375525.6889293,
  "books": [
+  {
+   "id": "phase-1-happy-new-millennium-4de51e",
+   "title": "Phase 1 | Happy New Millennium",
+   "author": "Bentley Gleason",
+   "year": 2026,
+   "cover": "cover.png",
+   "chapterCount": 10,
+   "wordCount": 4967,
+   "addedOn": 1797375525,
+   "section": "sjwyqz7"
+  },
   {
    "id": "the-bench-4d5011",
    "title": "The Bench",

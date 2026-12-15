@@ -1,0 +1,293 @@
+{
+ "index": 2,
+ "title": "Prologue",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Prologue",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "April 1995",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Bruce Anderson",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Menlo\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.32,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tCampaign posters were everywhere. Secret Service agents wherever you look. People making speeches, crowds chanting, anything you can think of. This was a major campaign rally destination in Baltimore, Maryland, for the 1996 Presidential election. It was all just part of the excitement of 1995, I guess.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThough it wouldn’t be like that for long. If it weren’t for me, Bruce Anderson, I mean. Everything was perfectly fine, all because I was here. Oh, I almost forgot- I need to tell you something.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tI, the newbie, was running for President of the United States, and I wasn’t just in Baltimore to watch. Oh, no- instead, I am, at this very moment, speaking at that rally. Maybe you should listen- this is why you should vote, after all. For me.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t“...Our world today is ruled by communists and tyrants. And, as much as we would like to hide it away, the United States isn’t perfect, either. Other candidates are blind to this, and the United States will soon become like these tyrants, too. That is why you should vote for me, Bruce Anderson. I will make sure everybody has a voice in this world, and will continue to for the next four years.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tI jump off of the stage and into the crowd. They are going to forever remember the person who will save them from the troubles to come. And just as I will catch them from the problems of the future, they will catch me.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tAll of a sudden, I feel a loud thud, and then a sharp pain in my head and my spine. Did they not catch me, the traveler from afar who came all this way to save them from their strife?",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThat’s when, in all of my soreness and pain, I realize I never heard anybody chant or agree to what I was saying when I was on the stage. I also realized that, in my excitement, there was only one or two people standing below the stage.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tI look up. There are two people standing over me, arguing over whether to take me to the hospital or not. I try to speak, but nothing comes out. Is that a star? I thought it was the middle of the day…",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "img",
+   "src": "images/OPS_images_image-1.png",
+   "alt": "Rectangle Rectangle",
+   "style": {
+    "mt": 0.0,
+    "mb": 0.0,
+    "align": "left",
+    "w": 34.036,
+    "ml": 0.0,
+    "mr": 0.0
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tAfter being in the hospital for several days, along with several news interviews from my hospital bed, I have decided that the people of the future, and the present, don’t deserve to be saved. They deserve the troubles to come. And I might just add a few of them to their cup as well. Y2K was never going to happen (believe me, I know), but, with a little bit of excessive technology, I could launch my greatest computer project yet. It wouldn’t be payback, or another desperate cry to save this world. Oh, no. It would be revenge on the people I tried to save.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.091,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.458,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  }
+ ]
+}

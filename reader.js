@@ -717,11 +717,13 @@ const R = {
         g.strokeStyle = t.line; g.beginPath(); g.moveTo(x, y); g.lineTo(x + it.w, y); g.stroke();
       }
     }
-    if (!page.cover) this.drawChrome(g, ci, pi);
     return bmp;
   },
-  drawChrome(g, ci, pi) {
-    const t = theme(), geom = this.geom;
+  drawChrome() {
+    /* Header, footer, progress line and bookmark ribbon stay fixed on screen; only their contents update. */
+    const g = this.ctx, t = theme(), geom = this.geom, ci = this.ci, pi = this.pi;
+    const pages = this.layouts[ci];
+    if (!pages || this.mode !== "page" || pages[Math.min(pi, pages.length - 1)].cover) return;
     if (state.settings.viewMode !== "immersive") {
       g.textAlign = "center"; g.fillStyle = t.muted; g.font = uf(11);
       g.fillText(this.book.chapters[ci].title, geom.cw / 2, 34);
@@ -729,10 +731,8 @@ const R = {
       const label = total ? `${here + pi} of ${total}` : `Chapter ${ci + 1} of ${this.book.chapters.length}`;
       g.fillText(label, geom.cw / 2, geom.ch - 22);
       g.textAlign = "left";
-      if (ci === this.ci) {
-        g.strokeStyle = t.accent; g.lineWidth = 2; g.beginPath();
-        g.moveTo(0, geom.ch - 1); g.lineTo(geom.cw * this.percentNow() / 100, geom.ch - 1); g.stroke(); g.lineWidth = 1;
-      }
+      g.strokeStyle = t.accent; g.lineWidth = 2; g.beginPath();
+      g.moveTo(0, geom.ch - 1); g.lineTo(geom.cw * this.percentNow() / 100, geom.ch - 1); g.stroke(); g.lineWidth = 1;
     }
     if (this.isBookmarked(ci, pi)) {
       const x = geom.cw - 52; g.fillStyle = t.accent; g.beginPath();
@@ -748,6 +748,7 @@ const R = {
     this.drawOverlays();
   },
   drawOverlays() {
+    this.drawChrome();
     this.drawToolbar();
     if (this.toastMsg) this.drawToast();
   },
@@ -825,6 +826,7 @@ const R = {
           g.fillStyle = t.bg; g.fillRect(0, 0, geom.cw, geom.ch);
           g.drawImage(old, -direction * d, 0, geom.cw, geom.ch);
           g.drawImage(next, direction * geom.cw - direction * d, 0, geom.cw, geom.ch);
+          this.drawChrome();                       // fixed in place, already showing the new page's numbers
           this.drawToolbar();
           if (p < 1) requestAnimationFrame(step); else finish();
         };
@@ -1008,12 +1010,14 @@ const R = {
 
   // ----- search -----
   openSearch() {
-    $("searchWrap").hidden = false; $("searchInput").value = ""; $("searchInfo").textContent = "Press Return";
-    setTimeout(() => $("searchInput").focus(), 30);
+    $("searchWrap").hidden = false; $("searchInput").value = ""; $("searchInfo").textContent = "Type a word, then tap Search";
+    $("searchInput").focus();                     // inside the tap, so iPhones/iPads raise the keyboard
+    setTimeout(() => $("searchInput").focus(), 60);
   },
   closeSearch() { $("searchWrap").hidden = true; $("searchInput").blur(); },
   async runSearch(e) {
     e.preventDefault();
+    $("searchInput").blur();
     const query = $("searchInput").value.trim();
     $("searchInfo").textContent = "Searching…";
     const hits = await searchBook(this.book, query);

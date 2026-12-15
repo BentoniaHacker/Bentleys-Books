@@ -1,1 +1,16 @@
-{"format": 2, "updatedAt": 0, "books": []}
+{
+ "format": 2,
+ "updatedAt": 1797304172.3268912,
+ "books": [
+  {
+   "id": "the-bench-ebook-test-e0b6f5",
+   "title": "The Bench eBook Test",
+   "author": "Bentley Gleason",
+   "year": 2026,
+   "cover": "cover.png",
+   "chapterCount": 6,
+   "wordCount": 846,
+   "addedOn": 1797304172
+  }
+ ]
+}

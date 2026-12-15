@@ -1,0 +1,16 @@
+{
+ "index": 0,
+ "title": "Cover",
+ "blocks": [
+  {
+   "type": "img",
+   "src": "images/OPS_images_cover-image.png",
+   "alt": "cover-image, The Bench eBook Test",
+   "style": {
+    "mt": 0.5,
+    "mb": 0.5,
+    "align": "left"
+   }
+  }
+ ]
+}

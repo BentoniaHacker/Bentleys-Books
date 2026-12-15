@@ -1,0 +1,107 @@
+{
+ "index": 2,
+ "title": "Part One",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Part One",
+     "",
+     {
+      "family": "\"Snell Roundhand\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 4.545,
+    "family": "\"Helvetica Neue\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.22,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "img",
+   "src": "images/OPS_images_image.png",
+   "alt": "Line Line",
+   "style": {
+    "mt": 0.872,
+    "mb": 0.872,
+    "align": "center",
+    "w": 34.036,
+    "ml": 0.0,
+    "mr": 0.0
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 4.545,
+    "family": "\"Snell Roundhand\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.26,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Generation to Generation",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 4.545,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.26,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "h1",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  }
+ ]
+}

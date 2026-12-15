@@ -25,7 +25,16 @@ const store = {
       return await res.json();
     } catch (e) { return null; }
   },
-  async loadLibrary() { return ((await this.readJson(`${PUBLISHED}/library.json?t=${Date.now()}`)) || {}).books || []; },
+  async loadLibrary() {
+    const lib = (await this.readJson(`${PUBLISHED}/library.json?t=${Date.now()}`)) || {}, books = lib.books || [];
+    let sections = lib.sections;
+    if (!Array.isArray(sections)) {                                  // older library: one section per year
+      const years = [...new Set(books.map(b => b.year || 0))].sort((a, b) => b - a);
+      sections = years.map(y => ({ id: "y" + y, name: y ? String(y) : "Other" }));
+      books.forEach(b => { if (b.section === undefined) b.section = "y" + (b.year || 0); });
+    }
+    return { books, sections };
+  },
   async loadBook(id) { return this.readJson(`${PUBLISHED}/books/${id}/book.json`); },
   async loadChapter(id, file) {
     const key = id + "/" + file;
@@ -53,7 +62,7 @@ const state = (() => {
   if (!themes[s.theme]) s.theme = "paper";
   if (!["book", "tight", "normal", "roomy"].includes(s.lineSpacing)) s.lineSpacing = "book";
   if (!["full", "calm", "immersive"].includes(s.viewMode)) s.viewMode = "calm";
-  s.fontSize = Math.max(14, Math.min(36, parseInt(s.fontSize, 10) || 20));
+  s.fontSize = Math.max(11, Math.min(36, parseInt(s.fontSize, 10) || 20));
   if (typeof s.fontMode !== "string") s.fontMode = "book";
   return {
     data,
@@ -515,7 +524,7 @@ function imageInfo(bookId, src) { const v = images.get(bookId + "/" + src); retu
 const R = {
   view: null, book: null, mode: "page", layouts: {}, ci: 0, pi: 0, highlight: "", gen: 0,
   animating: false, toolbarShown: true, listKind: "contents", listPage: 0, results: [], resultQuery: "", hits: [], toolbarHits: [],
-  bmp: null, toastMsg: "", saveTimer: null, resizeTimer: null, knownIds: new Set(), books: [], wheelAcc: 0, lastWheel: 0, pressed: null,
+  bmp: null, toastMsg: "", saveTimer: null, resizeTimer: null, knownIds: new Set(), books: [], sections: [], wheelAcc: 0, lastWheel: 0, pressed: null,
   geom: null, env: null, dpr: 1,
 
   canvas: null, ctx: null,
@@ -545,7 +554,8 @@ const R = {
     await this.reloadLibrary(true);
   },
   async reloadLibrary(first) {
-    const books = await store.loadLibrary();
+    const { books, sections } = await store.loadLibrary();
+    this.sections = sections;
     const newOnes = books.filter(b => !this.knownIds.has(b.id));
     if (!first && newOnes.length) this.toast(`New on the shelf: ${newOnes[0].title}`);
     this.knownIds = new Set(books.map(b => b.id));
@@ -568,12 +578,15 @@ const R = {
       p.innerHTML = "Nothing on the shelf yet.<br>Add an EPUB on the Admin page.";
       shelf.append(p); return;
     }
-    const years = [...new Set(this.books.map(b => b.year || 0))].sort((a, b) => b - a);
-    for (const year of years) {
-      const h = document.createElement("div"); h.className = "year"; h.textContent = year ? String(year) : "Undated";
+    const groups = this.sections.map(sec => ({ name: sec.name, books: this.books.filter(b => b.section === sec.id) }));
+    const loose = this.books.filter(b => !this.sections.some(sec => sec.id === b.section));
+    if (loose.length) groups.push({ name: "Other", books: loose });
+    for (const group of groups) {
+      if (!group.books.length) continue;
+      const h = document.createElement("div"); h.className = "year"; h.textContent = group.name;
       const rule = document.createElement("div"); rule.className = "rule";
       const grid = document.createElement("div"); grid.className = "grid";
-      for (const b of this.books.filter(x => (x.year || 0) === year).sort((a, c) => (c.addedOn || 0) - (a.addedOn || 0))) {
+      for (const b of group.books.sort((a, c) => (c.addedOn || 0) - (a.addedOn || 0))) {
         const cell = document.createElement("button"); cell.className = "book";
         const cover = document.createElement("div"); cover.className = "cover";
         const plain = () => {
@@ -858,10 +871,31 @@ const R = {
   },
 
   // ----- input -----
-  onPointerDown(e) { this.pressed = [e.clientX, e.clientY]; },
+  onPointerDown(e) {
+    this.pressed = [e.clientX, e.clientY]; this.dragging = false; this.samples = [[performance.now(), e.clientY]];
+    if (this.mode === "list") { this.stopMomentum(); this.lastY = e.clientY; try { this.canvas.setPointerCapture(e.pointerId); } catch (err) { /* ok */ } }
+  },
+  onPointerMove(e) {
+    if (!this.pressed || this.mode !== "list" || this.view !== "reader") return;
+    if (!this.dragging && Math.abs(e.clientY - this.pressed[1]) > 8) this.dragging = true;
+    if (!this.dragging) return;
+    this.listScrollBy(this.lastY - e.clientY);
+    this.lastY = e.clientY;
+    const now = performance.now(); this.samples.push([now, e.clientY]);
+    this.samples = this.samples.filter(p => now - p[0] < 100);
+  },
   onPointerUp(e) {
     if (this.view !== "reader" || !this.pressed) return;
     const [x0, y0] = this.pressed; this.pressed = null;
+    if (this.mode === "list") {
+      if (this.dragging) {
+        this.dragging = false;
+        const first = this.samples[0], last = this.samples[this.samples.length - 1];
+        if (first && last && last[0] > first[0]) this.startMomentum((first[1] - last[1]) / (last[0] - first[0]));
+        return;
+      }
+      this.onTap(e.clientX, e.clientY); return;
+    }
     const dx = e.clientX - x0, dy = e.clientY - y0;
     if (Math.abs(dx) >= 45 && Math.abs(dx) > Math.abs(dy) * 1.2) this.turn(dx < 0 ? 1 : -1);
     else if (Math.abs(dy) >= 70 && Math.abs(dy) > Math.abs(dx) * 1.2 && this.mode === "page") this.turn(dy < 0 ? 1 : -1);
@@ -879,6 +913,7 @@ const R = {
   onWheel(e) {
     if (this.view !== "reader") return;
     e.preventDefault();
+    if (this.mode === "list") { this.stopMomentum(); this.listScrollBy(e.deltaY); return; }
     const now = performance.now();
     if (now - this.lastWheel < 500) { this.wheelAcc = 0; return; }
     this.wheelAcc += (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY);
@@ -889,7 +924,10 @@ const R = {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (this.view !== "reader") return;
     const map = { ArrowRight: 1, ArrowDown: 1, " ": 1, PageDown: 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1 };
-    if (map[e.key]) { e.preventDefault(); this.turn(map[e.key]); }
+    if (map[e.key] && this.mode === "list") {
+      e.preventDefault();
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") this.listScrollBy(map[e.key] * 52); else this.listTurn(map[e.key]);
+    } else if (map[e.key]) { e.preventDefault(); this.turn(map[e.key]); }
     else if (e.key === "Escape") this.onEscape();
     else if (e.key === "m") this.toggleToolbar();
   },
@@ -931,20 +969,57 @@ const R = {
     if (this.listKind === "marks") return state.book(this.book.id).bookmarks.map(m => ({ label: `Ch ${m.chapter + 1}  ·  ${m.label}`, sub: "✕", ci: m.chapter, block: m.block, pos: m.pos, mark: m }));
     return this.results;
   },
-  listRows() { return Math.max(1, Math.floor((this.geom.ch - 100 - 64) / 52)); },
+  listView() { return { top: 86, bottom: this.geom.ch - 8 }; },
   showList(kind, startAtCurrent = true) {
-    this.mode = "list"; this.listKind = kind; this.listPage = 0;
-    if (kind === "contents" && startAtCurrent) this.listPage = Math.floor(this.ci / Math.max(1, this.listRows()));
+    this.mode = "list"; this.listKind = kind; this.listScroll = 0; this.stopMomentum();
+    if (kind === "contents" && startAtCurrent) {
+      const v = this.listView();
+      this.listScroll = Math.max(0, this.ci * 52 - (v.bottom - v.top) / 2 + 26);     // current chapter near the middle
+    }
     this.drawList();
   },
   drawList() {
-    const g = this.ctx, t = theme(), cw = this.geom.cw, ch = this.geom.ch;
+    const g = this.ctx, t = theme(), cw = this.geom.cw, ch = this.geom.ch, rowH = 52;
     g.fillStyle = t.bg; g.fillRect(0, 0, cw, ch);
     const pad = Math.max(24, Math.floor((cw - 680) / 2));
     this.hits = [];
-    const titles = { contents: "Contents", marks: "Bookmarks", results: "Search results" };
+    const items = this.listItems(), view = this.listView(), viewH = view.bottom - view.top;
+    const maxScroll = Math.max(0, items.length * rowH + 20 - viewH);
+    this.listScroll = Math.max(0, Math.min(this.listScroll || 0, maxScroll));
+
+    // rows (clipped under the header)
+    g.save(); g.beginPath(); g.rect(0, view.top, cw, viewH); g.clip();
     g.textBaseline = "middle";
-    g.textAlign = "left"; g.fillStyle = t.ink; g.font = uf(cw < 520 ? 20 : 24, "bold"); g.fillText(titles[this.listKind], pad, 50);
+    items.forEach((item, r) => {
+      const y = view.top + r * rowH - this.listScroll;
+      if (y + rowH < view.top || y > view.bottom) return;
+      g.textAlign = "left"; g.font = uf(16, item.current ? "bold" : "normal"); g.fillStyle = item.current ? t.accent : t.ink;
+      g.fillText(this.fitText(item.label, cw - 2 * pad - 90), pad, y + rowH / 2);
+      if (item.sub) { g.textAlign = "right"; g.font = uf(13); g.fillStyle = t.muted; g.fillText(item.sub, cw - pad, y + rowH / 2); }
+      g.strokeStyle = t.line; g.beginPath(); g.moveTo(pad, y + rowH - 0.5); g.lineTo(cw - pad, y + rowH - 0.5); g.stroke();
+      const y0 = Math.max(y, view.top), y1 = Math.min(y + rowH, view.bottom);
+      if (item.mark) {
+        this.hits.push([cw - pad - 50, y0, cw - pad, y1, () => this.removeMark(item.mark)]);
+        this.hits.push([pad, y0, cw - pad - 50, y1, () => this.pickItem(item)]);
+      } else this.hits.push([pad, y0, cw - pad, y1, () => this.pickItem(item)]);
+    });
+    if (!items.length) {
+      const msg = { contents: ["No chapters."], marks: ["No bookmarks yet.", "Tap Bookmark while reading."], results: ["No matches."] }[this.listKind];
+      g.textAlign = "left"; g.font = uf(15); g.fillStyle = t.muted; g.textBaseline = "alphabetic";
+      msg.forEach((line, i) => g.fillText(line, pad, view.top + 40 + i * 24));
+    }
+    g.restore();
+    if (maxScroll > 0) {                                   // thin scroll indicator
+      const barH = Math.max(30, viewH * viewH / (items.length * rowH + 20));
+      const barY = view.top + (viewH - barH) * (this.listScroll / maxScroll);
+      g.fillStyle = t.line; g.fillRect(cw - 5, barY, 3, barH);
+    }
+
+    // fixed header
+    g.fillStyle = t.bg; g.fillRect(0, 0, cw, 85);
+    const titles = { contents: "Contents", marks: "Bookmarks", results: "Search results" };
+    g.textBaseline = "middle"; g.textAlign = "left"; g.fillStyle = t.ink; g.font = uf(cw < 520 ? 20 : 24, "bold");
+    g.fillText(titles[this.listKind], pad, 50);
     let x = cw - pad;
     const tabs = [["close", "Close"], ["marks", "Bookmarks"], ["contents", "Contents"]];
     if (this.results.length) tabs.splice(1, 0, ["results", "Results"]);
@@ -960,30 +1035,23 @@ const R = {
       x -= w + gapTabs;
     }
     g.strokeStyle = t.line; g.beginPath(); g.moveTo(pad, 84.5); g.lineTo(cw - pad, 84.5); g.stroke();
-    const items = this.listItems(), rowH = 52, top = 100, rows = this.listRows();
-    const pages = Math.max(1, Math.ceil(items.length / rows));
-    this.listPage = Math.max(0, Math.min(this.listPage, pages - 1));
-    items.slice(this.listPage * rows, (this.listPage + 1) * rows).forEach((item, r) => {
-      const y = top + r * rowH;
-      g.textAlign = "left"; g.font = uf(16, item.current ? "bold" : "normal"); g.fillStyle = item.current ? t.accent : t.ink;
-      g.fillText(this.fitText(item.label, cw - 2 * pad - 90), pad, y + rowH / 2);
-      if (item.sub) { g.textAlign = "right"; g.font = uf(13); g.fillStyle = t.muted; g.fillText(item.sub, cw - pad, y + rowH / 2); }
-      g.strokeStyle = t.line; g.beginPath(); g.moveTo(pad, y + rowH - 0.5); g.lineTo(cw - pad, y + rowH - 0.5); g.stroke();
-      if (item.mark) {
-        this.hits.push([cw - pad - 50, y, cw - pad, y + rowH, () => this.removeMark(item.mark)]);
-        this.hits.push([pad, y, cw - pad - 50, y + rowH, () => this.pickItem(item)]);
-      } else this.hits.push([pad, y, cw - pad, y + rowH, () => this.pickItem(item)]);
-    });
-    if (!items.length) {
-      const msg = { contents: ["No chapters."], marks: ["No bookmarks yet.", "Tap Bookmark while reading."], results: ["No matches."] }[this.listKind];
-      g.textAlign = "left"; g.font = uf(15); g.fillStyle = t.muted; g.textBaseline = "alphabetic";
-      msg.forEach((line, i) => g.fillText(line, pad, top + 40 + i * 24));
-    }
-    g.textBaseline = "middle"; g.textAlign = "center"; g.font = uf(13); g.fillStyle = t.muted;
-    g.fillText(`‹     ${this.listPage + 1} of ${pages}     ›`, cw / 2, ch - 30);
-    this.hits.push([0, ch - 64, cw / 2, ch, () => this.listTurn(-1)]);
     g.textAlign = "left"; g.textBaseline = "alphabetic";
     if (this.toastMsg) this.drawToast();
+  },
+  listScrollBy(dy) { this.listScroll = (this.listScroll || 0) + dy; this.drawList(); },
+  stopMomentum() { this.momentum = null; },
+  startMomentum(velocity) {                              // velocity in px per ms; the list keeps gliding, then settles
+    if (Math.abs(velocity) < 0.05) return;
+    const token = this.momentum = { v: velocity, last: performance.now() };
+    const step = now => {
+      if (this.momentum !== token || this.mode !== "list") return;
+      const dt = Math.min(40, now - token.last); token.last = now;
+      const before = this.listScroll;
+      this.listScrollBy(token.v * dt);
+      token.v *= Math.pow(0.94, dt / 16);
+      if (Math.abs(token.v) > 0.02 && this.listScroll !== before) requestAnimationFrame(step); else this.momentum = null;
+    };
+    requestAnimationFrame(step);
   },
   fitText(text, maxW) {
     const g = this.ctx;
@@ -991,10 +1059,7 @@ const R = {
     while (text && g.measureText(text + "…").width > maxW) text = text.slice(0, -1);
     return text + "…";
   },
-  listTurn(direction) {
-    const rows = this.listRows(), pages = Math.max(1, Math.ceil(this.listItems().length / rows));
-    this.listPage = Math.max(0, Math.min(pages - 1, this.listPage + direction)); this.drawList();
-  },
+  listTurn(direction) { const v = this.listView(); this.stopMomentum(); this.listScrollBy(direction * (v.bottom - v.top) * 0.85); },
   pickItem(item) { this.highlight = this.listKind === "results" ? this.resultQuery : ""; this.jumpTo(item.ci, item.block, item.pos); },
   removeMark(mark) {
     const marks = state.book(this.book.id).bookmarks; marks.splice(marks.indexOf(mark), 1); state.save(); this.drawList();
@@ -1051,7 +1116,7 @@ const R = {
     add(note("Book default keeps each book's own typefaces."));
     add(head("Size"));
     const row = document.createElement("div"); row.className = "sizeRow";
-    const minus = document.createElement("button"); minus.className = "chip"; minus.textContent = "A−"; minus.onclick = () => this.setSetting("fontSize", Math.max(14, s.fontSize - 1));
+    const minus = document.createElement("button"); minus.className = "chip"; minus.textContent = "A−"; minus.onclick = () => this.setSetting("fontSize", Math.max(11, s.fontSize - 1));
     const plus = document.createElement("button"); plus.className = "chip"; plus.textContent = "A+"; plus.onclick = () => this.setSetting("fontSize", Math.min(36, s.fontSize + 1));
     const val = document.createElement("b"); val.textContent = s.fontSize; row.append(minus, val, plus); add(row);
     add(head("Line spacing"), this.chips(spacingChoices, s.lineSpacing, v => this.setSetting("lineSpacing", v)));
@@ -1084,8 +1149,9 @@ const R = {
     this.canvas = $("page");
     const c = this.canvas;
     c.addEventListener("pointerdown", e => this.onPointerDown(e));
+    c.addEventListener("pointermove", e => this.onPointerMove(e));
     c.addEventListener("pointerup", e => this.onPointerUp(e));
-    c.addEventListener("pointercancel", () => { this.pressed = null; });
+    c.addEventListener("pointercancel", () => { this.pressed = null; this.dragging = false; });
     c.addEventListener("wheel", e => this.onWheel(e), { passive: false });
     document.addEventListener("keydown", e => this.onKey(e));
     $("themeBtn").onclick = () => this.cycleTheme();

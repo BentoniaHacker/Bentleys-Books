@@ -30,8 +30,11 @@
   <div id="searchWrap" hidden>
     <form id="searchForm">
       <label for="searchInput">Search this book</label>
-      <input id="searchInput" type="search" autocomplete="off" autocapitalize="off" spellcheck="false">
-      <p id="searchInfo">Press Return</p>
+      <div class="searchRow">
+        <input id="searchInput" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button id="searchGo" type="submit">Search</button>
+      </div>
+      <p id="searchInfo">Type a word, then tap Search</p>
     </form>
   </div>
 

@@ -1,0 +1,288 @@
+{
+ "index": 7,
+ "title": "Chapter 5",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Chapter 5",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Albert",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "1977",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t",
+     ""
+    ],
+    [
+     "Losing a friend forever was enough. Losing all of his lifelong accomplishments was, well, something else. ",
+     "",
+     {
+      "size": 1.364,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.818,
+    "family": "\"Helvetica Neue\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.372,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tAlbert Calloway was at the Nashville, Tennessee Cemetery Garden, mourning, along with Barry and Thomas, for Louie. Not only was it the loss of a friend that he was dealing with, but it was also the loss of his lifelong achievement: the Furious Four. ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tWith Louie dead, there were less people in the band, and some fans might leave. But that wasn’t the only problem.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThe band’s record label was pushing at them more than ever, and the band and them were arguing over every cent that came out of their songs.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tTo put it simply, they couldn’t agree on anything, right down to who even owned what was clearly the Four’s property: their music.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tBack in 1977, it was time for Albert to give a few words about Louie. And he did give words, just not the most encouraging words. ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t“Louie was never a quitter,” began Albert, “He wouldn’t want us to give up, and he definitely wouldn’t want it to be just because he wasn’t there.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t“He would want us to continue being a band, making music, and having fun, even if it wasn’t with him.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t“But is that what is best for our band? What with our battle with the record company and the death of our dear friend, is that really the best course of action?”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  }
+ ]
+}

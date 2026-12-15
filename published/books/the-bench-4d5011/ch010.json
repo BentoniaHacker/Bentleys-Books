@@ -1,0 +1,288 @@
+{
+ "index": 9,
+ "title": "Chapter 6",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Chapter 6",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Mr. Calloway",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "2025",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t",
+     ""
+    ],
+    [
+     "Mr. Calloway was really beginning to make friends with that schoolboy Lucas. Every day on his way home from school, Lucas came to sit with him on his bench, and he always made sure that he was at the bench in time for Lucas. They had truly made friends.",
+     "",
+     {
+      "size": 1.364,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.818,
+    "family": "\"Helvetica Neue\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.372,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThis particular time, Mr. Calloway had decided that he would like to connect with the boy even further than just talking. He was going to bring a couple of pocketknives, along with… stories.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tHe was going to tell the boy stories about the town, and the morals that came with them. He would also teach him the fine art of whittling, using the pocketknives.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tSo on Tuesday, when Lucas was heading home from school, he was greeted at their bench with a warm smile and hello by Mr. Calloway. He was handed a pocketknife, and as they whittled, they talked for hours about problems, the town’s past, and politics.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tOne particular saying Mr. Calloway loved to share with friends was this: Always respect your neighbor, even if they are not respectful to you.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tWhen he shared this piece of advice with Lucas,  Lucas responded, asking if that meant that he needed to be friends with Aiden.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t“No, it doesn’t. You just need to respect him. You don’t need to do anything extra for him, but don’t do anything less. Pay just the right amount of respect to him. Think of it as your way of fighting back at him, but in a good way.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tLucas grinned and said, “You are one wise old man, Mr. Calloway.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "h1",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  }
+ ]
+}

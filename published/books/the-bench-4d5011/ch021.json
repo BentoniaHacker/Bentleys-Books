@@ -1,0 +1,334 @@
+{
+ "index": 20,
+ "title": "Chapter 15",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Chapter 15",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Mr. Calloway\n2025",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t",
+     "",
+     {
+      "size": 2.455,
+      "family": "\"Snell Roundhand\""
+     }
+    ],
+    [
+     "Mr. Calloway was caving in. After all, Lucas was making a very good point about how he was still receiving fan mail.",
+     "",
+     {
+      "size": 1.364,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.818,
+    "family": "\"Helvetica Neue\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.372,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThat’s when they had started to make a plan. They would call up Barry and Thomas, and they would fly in the next day. After that, they would go and try to find a good record label, and sign with it. Lucas would play the bass guitar, Albert would sing, Barry would play the drums, and Thomas would play the keyboard.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThey would sign as the Furious Four again, mostly due to the fact that Lucas was playing and also because that would be how they would be recognized.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThey would re-record all of their old songs, using the new record label. It would be key that they found a good record label, because they wouldn’t want to have a repeat of the last record label.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThe next day, Barry and Thomas arrived at Newark International Airport, and Lucas and Mr. Calloway were right there to pick them up. It was a heartfelt reunion.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThe sad thing about when people break up, either from a relationship, a band, or something else, is that they don’t usually stay friends after that.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tSo as you can imagine, it was a melancholy reunion for the three of them, standing there in the airport parking lot. They had all been through so much together, but, nevertheless, they had been separated through time. And now they were back together as friends.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThey went back to Mr. Calloway’s house, and Lucas became the star of the show due to his common ability to use computers. Though the 1984 Macintosh was a little old for Lucas to use, the combined help of Lucas’ modern computer skills and Mr. Calloway’s knowledge of the past proved successful in opening a tab where they could safely search for record labels in their area.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThe ended up searching through several labels’ websites before settling on one that they felt safe going to for a deal. The record label was called Revival Records.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tAfter arriving at Revival Records, they were able to make a deal with the label in ‘record’ time. They signed as The Furious Four, partially in honor of Louie and also due to the fact that Lucas had decided to become the youngest member of the band- the bass guitarist.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tIt was a new beginning for the three friends along with the young boy. They had found a chance, and they were going to take it the best they could. The Furious Four was back to stay.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "h1",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  }
+ ]
+}

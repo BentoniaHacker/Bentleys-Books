@@ -1,0 +1,143 @@
+{
+ "id": "the-bench-4d5011",
+ "title": "The Bench",
+ "author": "Bentley Gleason",
+ "language": "en",
+ "description": "",
+ "year": 2026,
+ "cover": "cover.png",
+ "wordCount": 6685,
+ "chapters": [
+  {
+   "title": "Cover",
+   "file": "ch001.json",
+   "words": 0
+  },
+  {
+   "title": "Prologue",
+   "file": "ch002.json",
+   "words": 145
+  },
+  {
+   "title": "Part One",
+   "file": "ch003.json",
+   "words": 5
+  },
+  {
+   "title": "Chapter 1",
+   "file": "ch004.json",
+   "words": 251
+  },
+  {
+   "title": "Chapter 2",
+   "file": "ch005.json",
+   "words": 383
+  },
+  {
+   "title": "Chapter 3",
+   "file": "ch006.json",
+   "words": 303
+  },
+  {
+   "title": "Chapter 4",
+   "file": "ch007.json",
+   "words": 258
+  },
+  {
+   "title": "Chapter 5",
+   "file": "ch008.json",
+   "words": 240
+  },
+  {
+   "title": "Part Two",
+   "file": "ch009.json",
+   "words": 5
+  },
+  {
+   "title": "Chapter 6",
+   "file": "ch010.json",
+   "words": 270
+  },
+  {
+   "title": "Chapter 7",
+   "file": "ch011.json",
+   "words": 364
+  },
+  {
+   "title": "Chapter 8",
+   "file": "ch012.json",
+   "words": 335
+  },
+  {
+   "title": "Chapter 9",
+   "file": "ch013.json",
+   "words": 369
+  },
+  {
+   "title": "Part Three",
+   "file": "ch014.json",
+   "words": 6
+  },
+  {
+   "title": "Chapter 10",
+   "file": "ch015.json",
+   "words": 623
+  },
+  {
+   "title": "Chapter 11",
+   "file": "ch016.json",
+   "words": 284
+  },
+  {
+   "title": "Chapter 12",
+   "file": "ch017.json",
+   "words": 283
+  },
+  {
+   "title": "Chapter 13",
+   "file": "ch018.json",
+   "words": 287
+  },
+  {
+   "title": "Chapter 14",
+   "file": "ch019.json",
+   "words": 346
+  },
+  {
+   "title": "Part Four",
+   "file": "ch020.json",
+   "words": 5
+  },
+  {
+   "title": "Chapter 15",
+   "file": "ch021.json",
+   "words": 435
+  },
+  {
+   "title": "Chapter 16",
+   "file": "ch022.json",
+   "words": 377
+  },
+  {
+   "title": "Chapter 17",
+   "file": "ch023.json",
+   "words": 400
+  },
+  {
+   "title": "Chapter 18",
+   "file": "ch024.json",
+   "words": 513
+  },
+  {
+   "title": "Epilogue",
+   "file": "ch025.json",
+   "words": 136
+  },
+  {
+   "title": "About the Author",
+   "file": "ch026.json",
+   "words": 62
+  }
+ ],
+ "fonts": []
+}

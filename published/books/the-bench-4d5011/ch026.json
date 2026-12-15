@@ -1,0 +1,175 @@
+{
+ "index": 25,
+ "title": "About the Author",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "About the Author",
+     "",
+     {
+      "size": 4.545,
+      "family": "\"Snell Roundhand\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.636,
+    "family": "\"Helvetica Neue\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.278,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "img",
+   "src": "images/OPS_images_IMG_1104.png",
+   "alt": "IMG_1104.heic",
+   "style": {
+    "mt": 0.872,
+    "mb": 0.872,
+    "align": "center",
+    "w": 23.37,
+    "ml": 0.0,
+    "mr": 0.872
+   },
+   "float": "left"
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Bentley Gleason",
+     "b"
+    ],
+    [
+     " has been an avid writer since he was in second grade. He hopes to be a published author (besides this and a few various small magazine and book compilations) soon. Aside from writing, he also enjoys technology, coding, and sometimes basketball. He loves to write.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.818,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.704,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 3.182,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.143,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Written by Bentley Gleason",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.455,
+    "family": "\"Snell Roundhand\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.257,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Proofread by Jessica Gleason",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.455,
+    "family": "\"Snell Roundhand\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.257,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 3.636,
+    "family": "\"Snell Roundhand\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.25,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Bentley’s Books | 2026",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 3.636,
+    "family": "\"Snell Roundhand\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.25,
+    "ws": "pre"
+   }
+  }
+ ]
+}

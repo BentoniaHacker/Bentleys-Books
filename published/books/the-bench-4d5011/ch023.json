@@ -1,0 +1,259 @@
+{
+ "index": 22,
+ "title": "Chapter 17",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Chapter 17",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Albert",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "2025 - A few weeks ago",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tAlbert Calloway had been in Longview, New Jersey for years now, and he was content with his life. No more fan mail to worry about (though he was too afraid to open his mailbox still), nothing to sing; it was just him, his hobbies, a bench on a boardwalk, and a few seagulls.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tHe was done with the hustle and bustle of life, and was ready to relax. He had taken up quite a few hobbies, such as wood carving, birdwatching, and studying the sunsets. He also went on frequent shopping sprees to the grocery store to buy food for the seagulls, but that was another story. ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThe people, sights, sounds, smells, and tastes of the boardwalk were, surprisingly, soothing to Albert after the stress of leading a band. He was able to watch the beautiful ocean, and he sometimes even saw marine life such as whales pop up from underneath the water.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tHis peaceful life on the bench couldn’t get any better. He was so happy with his newfound joy he found in being at the pier, and for the first time in 30 years, he felt content with his life.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tHe met all sorts of people while sitting on his peaceful bench. Just the other day, a kind, troubled but peaceful looking boy waved at him just as if Albert was an old friend of his. The strange thing was, he had never seen this boy in his life, and yet he was still waving at him.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tLater that week, he saw the boy again, supposedly on his way home from school on the boardwalk. The boy looked even more troubled this time, but was somehow still peaceful about it. What surprised Albert the most, though, was the fact that the boy decided to sit next to him on the bench, overlooking the sea. Then, the boy, Lucas, introduced himself and made it seem like Albert was the reason he was sitting there. Albert introduced himself as Mr. Calloway, and then the boy went on about his business.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tBefore long, Lucas and Albert had made a connection, becoming faster friends than when the Furious Four had formed. Their connection went beyond what Lucas knew about, into the past of Lucas’ favorite band, which happened to be the same band Albert was in all those years ago: the Furious Four.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "h1",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  }
+ ]
+}

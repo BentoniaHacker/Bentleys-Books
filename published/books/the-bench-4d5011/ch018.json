@@ -1,0 +1,267 @@
+{
+ "index": 17,
+ "title": "Chapter 13",
+ "blocks": [
+  {
+   "type": "h1",
+   "runs": [
+    [
+     "Chapter 13",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "Lucas",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "2025",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t",
+     ""
+    ],
+    [
+     "After having a warm embrace with Mr. Calloway, Lucas started fighting with him again. Neither would listen to the other, and they had different ideas on how to proceed.",
+     "",
+     {
+      "size": 1.364,
+      "family": "\"Times New Roman\""
+     }
+    ]
+   ],
+   "style": {
+    "size": 1.818,
+    "family": "\"Helvetica Neue\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.372,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tLucas felt like this called for a reboot of his favorite band. Ever since he read the letter, he decided that he wanted to help the Furious Four get back together, no matter what the cost. After all, Mr. Calloway was still receiving fan mail to this day!",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tMr. Calloway felt like it was the end of his music career, and that it had been for some time. He was firm on the fact that he didn’t want to agree with Lucas. He knew that the world had moved on from his kind of music, and he was still bitter about how he had to stop playing before the world stopped listening.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t“Lucas, I’m telling you, my band will never be the same. People in this world have moved on, and nobody cares anymore.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\t“But aren’t you a retired person with no need for a job? You would have no need to play for money or fame. It doesn’t matter if your band was on the streets with a hat in front of you- you would still be playing the music you love, alongside your lifelong friends.”",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tMr. Calloway gave a little grunting noise. It was clear that Lucas was getting through to him. Still, even if he did start again, it would never be the same without Louie. And, at this point, he argued, they were all old men who could very well die at any point.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   }
+  },
+  {
+   "type": "p",
+   "runs": [
+    [
+     "\tThe arguing went on for hours. Nobody would listen to the other, and they couldn’t agree.",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 1.364,
+    "family": "\"Times New Roman\"",
+    "align": "left",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.654,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 2.224,
+    "ws": "pre"
+   },
+   "breakAfter": true
+  },
+  {
+   "type": "h1",
+   "runs": [
+    [
+     " ",
+     ""
+    ]
+   ],
+   "style": {
+    "size": 2.273,
+    "family": "\"Snell Roundhand\"",
+    "align": "center",
+    "indent": 0.0,
+    "mt": 0.0,
+    "mb": 0.0,
+    "ml": 0.0,
+    "mr": 0.0,
+    "lh": 1.24,
+    "ws": "pre"
+   }
+  }
+ ]
+}

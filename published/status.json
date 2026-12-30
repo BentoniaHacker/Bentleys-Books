@@ -1,11 +1,17 @@
 {
- "updatedAt": 1797376862,
+ "updatedAt": 1798674642,
  "results": [
   {
-   "name": "1797376851246-The_Y2K_Truth___Phase_1.epub",
+   "name": "the-y2k-truth-phase-1-5bfb6e",
+   "ok": true,
+   "message": "removed",
+   "at": 1798674642
+  },
+  {
+   "name": "1798667441784-The_Y2K_Truth_Phase_1.epub",
    "ok": true,
    "message": "added to the library",
-   "at": 1797376862
+   "at": 1798674642
   }
  ]
 }
